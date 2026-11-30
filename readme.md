@@ -30,6 +30,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [xsv](https://github.com/BurntSushi/xsv) - Fast CSV command line toolkit written in Rust.
 - [csvdiff](https://github.com/aswinkarthik/csvdiff) - Fast diff tool for comparing csv files.
 - [sc-im](https://github.com/andmarti1424/sc-im) - ncurses spreadsheet program for terminal.
+- [qbo-ofx-validator](https://github.com/hanzili/qbo-ofx-validator) - Validate QuickBooks (.qbo / OFX) and Xero Bank Statement CSV files locally with zero external dependencies.
 
 ## File system
 
