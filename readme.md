@@ -115,7 +115,9 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Python
 
+- [bonus-ev-calculator](https://github.com/Kuldar-K/bonus-ev-calculator) - Expected value of a deposit bonus under a wagering requirement: closed form plus a seeded Monte Carlo that prices bust rate and cashout caps.
 - [livepython](https://github.com/agermanidis/livepython) - Visually trace python code in real-time.
+- [provably-fair-verifier](https://github.com/Kuldar-K/provably-fair-verifier) - Recompute HMAC-SHA256 provably fair results for dice and crash games from server seed, client seed and nonce.
 - [rq](https://github.com/rq/rq) - Simple job queues for Python.
 - [tg](https://github.com/paul-nameless/tg) - Telegram terminal client.
 - [visa-cli](https://github.com/rand-net/visa-cli) - Visa Requirements terminal interface.
