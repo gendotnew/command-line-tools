@@ -51,6 +51,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [git](https://www.explainshell.com/explain/git) - The stupid content tracker.
 - [hub](https://github.com/github/hub) - Wrapper around Git to extend it with features.
 - [tig](https://jonas.github.io/tig/) - Text-mode interface for git.
+- [git-secret-shield](https://github.com/Ethan-da-Tech-Wizard/git-secret-shield) - Offline Python stdlib pre-commit secret scanner and redactor for catching credential-shaped strings in files and staged Git changes.
 
 ## Go
 
@@ -95,6 +96,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [bandwhich](https://github.com/imsnif/bandwhich) - CLI utility for displaying current network utilization by process, connection and remote IP/hostname.
 - [httpie](https://github.com/httpie/httpie) - Modern, user-friendly command-line HTTP client for the API era.
 - [http-prompt](https://github.com/httpie/http-prompt) - Interactive command-line HTTP and API testing tool built on top of HTTPie with autocomplete, syntax highlighting, and more.
+- [wireguard-mesh-configurator](https://github.com/Ethan-da-Tech-Wizard/wireguard-mesh-configurator) - Zero-dependency Python CLI for generating, visualizing, and auditing WireGuard mesh configurations and subnet collisions.
 
 ## Nix
 
