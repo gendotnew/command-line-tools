@@ -30,6 +30,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [xsv](https://github.com/BurntSushi/xsv) - Fast CSV command line toolkit written in Rust.
 - [csvdiff](https://github.com/aswinkarthik/csvdiff) - Fast diff tool for comparing csv files.
 - [sc-im](https://github.com/andmarti1424/sc-im) - ncurses spreadsheet program for terminal.
+- [sub-bleed-scanner-cli](https://github.com/pjrpjr/sub-bleed-scanner-cli) - Local, zero-upload CLI to detect hidden recurring subscriptions and silent price hikes from bank or card CSV exports.
 
 ## File system
 
