@@ -449,6 +449,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Untree](https://github.com/codeinred/untree) - Converts tree diagrams produced by tree back into directory file structures.
 - [IDNT](https://github.com/r-darwish/idnt) - Batch software uninstall.
 - [capcut-cli](https://github.com/renezander030/capcut-cli) - Edit CapCut and JianYing video project drafts from the terminal.
+- [cinema-lut-cli](https://github.com/pjrpjr/cinema-lut-cli) - Generate 17x17x17 and 33x33x33 .CUBE 3D LUTs for CapCut, DaVinci Resolve, and Premiere Pro with zero dependencies.
 
 ## Related
 
