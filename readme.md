@@ -50,6 +50,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [fac](https://github.com/mkchoi212/fac) - Easy-to-use CUI for fixing git conflicts.
 - [git](https://www.explainshell.com/explain/git) - The stupid content tracker.
 - [hub](https://github.com/github/hub) - Wrapper around Git to extend it with features.
+- [RepoDoctor](https://github.com/Feynman-13/repo-doctor) - Scores any Git repository on 28 checks and prints a 0-100 health grade with exact fixes, using zero runtime dependencies.
 - [tig](https://jonas.github.io/tig/) - Text-mode interface for git.
 
 ## Go
