@@ -79,6 +79,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [PlistBuddy](https://www.unix.com/man-page/osx/8/PlistBuddy/) - Read and write values to plists.
 - [softwareupdate](https://www.unix.com/man-page/osx/8/softwareupdate/) - System software update tool.
 - [iStats](https://github.com/Chris911/iStats) - Mac stats.
+- [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Read-only macOS command-line tool that explains CPU, memory pressure, swap, and storage when a Mac feels slow.
 - [mas](https://github.com/mas-cli/mas) - Command line interface for the Mac App Store.
 - [time](https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man3/time.3.html)
 - [switchaudio-osx](https://github.com/deweller/switchaudio-osx) - Change the audio source for Mac OS X from the command line.
