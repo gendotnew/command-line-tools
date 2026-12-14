@@ -30,6 +30,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [xsv](https://github.com/BurntSushi/xsv) - Fast CSV command line toolkit written in Rust.
 - [csvdiff](https://github.com/aswinkarthik/csvdiff) - Fast diff tool for comparing csv files.
 - [sc-im](https://github.com/andmarti1424/sc-im) - ncurses spreadsheet program for terminal.
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline SHA-256 and Ed25519 release evidence verifier and CSV decimal rounding parity CLI.
 
 ## File system
 
