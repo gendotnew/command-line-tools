@@ -454,6 +454,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Awesome CLI apps](https://github.com/aharris88/awesome-cli-apps)
 - [Awesome command line apps](https://github.com/herrbischoff/awesome-command-line-apps)
+- [Awesome dev tools](https://github.com/open-lists/awesome-dev-tools) - Command line, Git, API, database and container tools that work across languages.
 - [Awesome shell](https://github.com/alebcay/awesome-shell)
 - [Structured text tools](https://github.com/dbohdan/structured-text-tools) - List of text-based file formats and command line tools for manipulating each.
 
