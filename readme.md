@@ -119,6 +119,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [rq](https://github.com/rq/rq) - Simple job queues for Python.
 - [tg](https://github.com/paul-nameless/tg) - Telegram terminal client.
 - [visa-cli](https://github.com/rand-net/visa-cli) - Visa Requirements terminal interface.
+- [caffeine-half-life-and-sleep-data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) - Zero-dependency Python 3 CLI and CC-BY-4.0 dataset for calculating caffeine half-life decay and bedtime cutoff times across 31 coffees and teas.
 
 ## Ruby
 
