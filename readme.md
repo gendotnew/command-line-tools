@@ -449,6 +449,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Untree](https://github.com/codeinred/untree) - Converts tree diagrams produced by tree back into directory file structures.
 - [IDNT](https://github.com/r-darwish/idnt) - Batch software uninstall.
 - [capcut-cli](https://github.com/renezander030/capcut-cli) - Edit CapCut and JianYing video project drafts from the terminal.
+- [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that runs Terraform and OpenTofu configurations without the terraform binary.
 
 ## Related
 
