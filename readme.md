@@ -111,6 +111,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Productivity
 
 - [eureka](https://github.com/simeg/eureka) - CLI tool to input and store your ideas without leaving the terminal.
+- [office-pdf-local-fidelity-benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT CLI auditor & 25-fixture suite for locally detecting fake black-box PDF redaction leaks and OOXML fidelity issues.
+- [voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Zero-dependency MIT Node CLI querying 16 source-audited open speech, ASR, and voice-agent benchmarks (Markdown/JSON/CSV).
 - [cb](https://github.com/Slackadays/Clipboard) - Powerful clipboard manager for all platforms.
 
 ## Python
