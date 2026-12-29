@@ -95,6 +95,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [bandwhich](https://github.com/imsnif/bandwhich) - CLI utility for displaying current network utilization by process, connection and remote IP/hostname.
 - [httpie](https://github.com/httpie/httpie) - Modern, user-friendly command-line HTTP client for the API era.
 - [http-prompt](https://github.com/httpie/http-prompt) - Interactive command-line HTTP and API testing tool built on top of HTTPie with autocomplete, syntax highlighting, and more.
+- [easyleadcloud-mx-check](https://github.com/zestifym1771-sketch/easyleadcloud-mx-check) - Zero-dependency CLI and MCP server to verify DNS MX, SPF, and DMARC records via DNS-over-HTTPS.
 
 ## Nix
 
@@ -112,6 +113,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [eureka](https://github.com/simeg/eureka) - CLI tool to input and store your ideas without leaving the terminal.
 - [cb](https://github.com/Slackadays/Clipboard) - Powerful clipboard manager for all platforms.
+- [zestify-fee-calc](https://github.com/zestifym1771-sketch/zestify-fee-calc) - Command-line and MCP calculator for Stripe, PayPal, Square, Shopify, Etsy, and Upwork fees and gross-ups.
 
 ## Python
 
