@@ -152,6 +152,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [prerenderbuddy cli](https://github.com/kopachlager/prerenderbuddy-cli) - CLI utility for crawler visibility checks and raw-vs-rendered website comparisons for SEO and bot indexing workflows.
 - [up](https://github.com/apex/up) - Deploy infinitely scalable serverless apps, apis, and sites in seconds to AWS.
 - [urlsup](https://github.com/simeg/urlsup) - CLI to validate URLs in files.
+- [automatio](https://github.com/automatio-co/cli) - Give a task to an AI agent from the terminal and get its answer; also searches and reads web pages.
 
 ## Logging
 
